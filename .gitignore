@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Raw data (do not upload)
+data/raw/
+
+
+# --- Vendor / proprietary data ---
+data/processed/close_prices.csv
+
+# --- Intermediate & exploratory outputs ---
+outputs/
+
+# --- Generated features (can be rebuilt) ---
+data/processed/features*.csv
+data/processed/scatter_*.csv
+data/processed/rolling_corr_*.csv
+data/processed/systemic_risk_index_multiwindow.csv
